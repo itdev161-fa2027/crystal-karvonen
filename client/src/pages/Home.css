@@ -5,6 +5,9 @@
 }
 
 .home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 2rem;
 }
 
@@ -26,6 +29,22 @@
 
 .create-post-button:hover {
   background-color: #21a1c4;
+}
+
+.auth-message {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.auth-message a {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-message a:hover {
+  text-decoration: underline;
 }
 
 .loading,
