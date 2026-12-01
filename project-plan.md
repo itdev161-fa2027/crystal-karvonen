@@ -41,9 +41,9 @@ Categories: Technology, lifestyle, tutorial, other. Older posts without a catego
 
 ### Task List
 
-1. Create the final-project branch and project-plan.md - [2]
-2. Install react-markdown and remark-gfm - [2]
-3. Render the post body as Markdown in PostDetail.jsx - [2]
+1. Create the final-project branch and project-plan.md - [2] Done
+2. Install react-markdown and remark-gfm - [2] Done
+3. Render the post body as Markdown in PostDetail.jsx - [2] Done
 4. Add the Markdown preview to PostForm.jsx - [2]
 5. Show a plain-text preview in PostCard.jsx - [2]
 6. Add the category field to the Post schema and routes - [3]

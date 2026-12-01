@@ -32,6 +32,8 @@ app.get('/', (req, res) =>
  * @route POST api/users
  * @desc Register user
  */
+
+
 app.post('/api/users', [
   check('name', 'Name is required').not().isEmpty(),
   check('email', 'Please include a valid email').isEmail(),
@@ -71,7 +73,8 @@ try {
     // Create JWT payload
     const payload = {
         user: {
-            id: user.id
+            id: user.id,
+            name: user.name
         }
     };
 
@@ -131,9 +134,10 @@ app.post('/api/auth', [
       // Create JWT payload
       const payload = {
         user: {
-          id: user.id
+            id: user.id,
+            name: user.name
         }
-      };
+    };
 
       // Generate JWT token
       jwt.sign(
