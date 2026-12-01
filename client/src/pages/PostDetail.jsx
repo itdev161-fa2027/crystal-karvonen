@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getPostById } from '../services/api';
 import './PostDetail.css';
+import Markdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 const PostDetail = () => {
   const { id } = useParams();
@@ -76,9 +78,9 @@ const PostDetail = () => {
           </span>
         </div>
         <div className="post-detail-body">
-          {post.body.split('\n').map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
+          <Markdown remarkPlugins={[remarkGfm]}>
+             {post.body} 
+          </Markdown>
         </div>
         {/* Edit and Delete buttons will be added in Activity 9 */}
       </article>
