@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import './PostForm.css';
+import Markdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 const PostForm = ({ mode, initialData, onSubmit, onCancel, loading }) => {
   // Start with the post's values when editing, or empty fields when creating
@@ -81,7 +83,16 @@ const PostForm = ({ mode, initialData, onSubmit, onCancel, loading }) => {
             disabled={loading}
           />
           {errors.body && <span className="field-error">{errors.body}</span>}
+
+          <div className="markdown-preview">
+            <h3>Preview</h3>
+            <Markdown remarkPlugins={[remarkGfm]}>
+              {body}
+            </Markdown>
+          </div>
         </div>
+
+        
 
         <div className="form-actions">
           <button type="submit" className="submit-button" disabled={loading}>
