@@ -1,6 +1,7 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useContext } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { getPostById } from '../services/api';
+import { getPostById, deletePost } from '../services/api';
+import { AuthContext } from '../context/authContext';
 import './PostDetail.css';
 import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
