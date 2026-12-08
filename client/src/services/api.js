@@ -79,9 +79,9 @@ export const getPostById = async (id) => {
 
 
 // Create a new post
-export const createPost = async (title, body) => {
+export const createPost = async (title, body, category) => {
   try {
-    const response = await api.post('/posts', { title, body });
+    const response = await api.post('/posts', { title, body, category});
     return response.data;
   } catch (error) {
     console.error('Error creating post:', error);
@@ -90,9 +90,9 @@ export const createPost = async (title, body) => {
 };
 
 // Update a post
-export const updatePost = async (id, title, body) => {
+export const updatePost = async (id, title, body, category) => {
   try {
-    const response = await api.put(`/posts/${id}`, { title, body });
+    const response = await api.put(`/posts/${id}`, { title, body, category });
     return response.data;
   } catch (error) {
     console.error('Error updating post:', error);

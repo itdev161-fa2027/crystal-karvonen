@@ -8,10 +8,12 @@ const PostForm = ({ mode, initialData, onSubmit, onCancel, loading }) => {
   const [formData, setFormData] = useState({
     title: initialData?.title || '',
     body: initialData?.body || '',
+    category: initialData?.category || 'Technology', 
   });
+
   const [errors, setErrors] = useState({});
 
-  const { title, body } = formData;
+  const { title, body, category } = formData;
 
   const onChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -47,8 +49,10 @@ const PostForm = ({ mode, initialData, onSubmit, onCancel, loading }) => {
       return;
     }
 
-    await onSubmit(title.trim(), body.trim());
+    await onSubmit(title.trim(), body.trim(), category);
   };
+
+
 
   return (
     <div className="post-form">
@@ -92,7 +96,24 @@ const PostForm = ({ mode, initialData, onSubmit, onCancel, loading }) => {
           </div>
         </div>
 
-        
+        <div className="form-group">
+          <label htmlFor="category">Category</label>
+          <select
+            id="category"
+            name="category"
+            value={category}
+            onChange={onChange}
+            disabled={loading}
+          >
+            <option value="Technology">Technology</option>
+            <option value="Lifestyle">Lifestyle</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Travel">Travel</option>
+            <option value="Food">Food</option>
+            <option value="Sports">Sports</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
 
         <div className="form-actions">
           <button type="submit" className="submit-button" disabled={loading}>

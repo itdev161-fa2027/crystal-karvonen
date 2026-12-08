@@ -20,6 +20,12 @@ const PostSchema = new mongoose.Schema({
     type: Date,
     default: Date.now,
   },
+  category: {
+  type: String,
+  enum: [ 'Technology', 'Lifestyle', 'Entertainment', 'Travel', 'Food', 'Sports', 'Other', 'Uncategorized' ],
+  default: 'Uncategorized',
+  },
+
 });
 
 const Post = mongoose.model('Post', PostSchema);

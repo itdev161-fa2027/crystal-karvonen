@@ -15,6 +15,7 @@ const PostCard = ({ post }) => {
         <div className="post-meta">
           <span className="post-author">By {post.user?.name || 'Unknown'}</span>
           <span className="post-date">{formatDate(post.createDate)}</span>
+          <span className="post-category">{post.category}</span>
         </div>
         <p className="post-preview">
           {removeMarkdown(post.body).substring(0, 150)}
