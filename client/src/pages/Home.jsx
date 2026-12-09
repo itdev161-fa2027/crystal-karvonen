@@ -5,13 +5,13 @@ import { getPosts } from '../services/api';
 import { AuthContext } from '../context/authContext';
 import './Home.css';
 
-const categories = ['All', 'Technology', 'Lifestyle', 'Entertainment', 'Travel', 'Food', 'Sports', 'Other'];
+const categories = ['All', 'Technology', 'Lifestyle', 'Entertainment', 'Travel', 'Food', 'Sports', 'Other']; //
 
 const Home = () => {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [category, setCategory] = useState('All');
+  const [category, setCategory] = useState('All'); //
   const { user } = useContext(AuthContext);
 
   useEffect(() => {
@@ -32,7 +32,7 @@ const Home = () => {
     };
 
     fetchPosts();
-  }, [category]); // Re-fetch posts when the category changes
+  }, [category]); //refetch posts when the category changes
 
   if (error) {
     return <div className="container error">{error}</div>;
@@ -70,7 +70,7 @@ const Home = () => {
       </div>
 
       <div className="category-filters">
-        {categories.map((cat) => (
+        {categories.map((cat) => ( // 
           <button
             key={cat}
             onClick={() => setCategory(cat)}

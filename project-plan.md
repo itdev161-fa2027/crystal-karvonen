@@ -96,3 +96,21 @@ Problems:
 
 Remaining work: Run every check and record results, write the README section, record the video, and merge final-project into main
 
+
+## Final: Test Results
+
+- A link typed in markdown is clickable -[Pass]
+- Lists display correctly -[Pass]
+- Editing a post keeps the formatting correct -[Pass]
+- The preview updates as the user types -[Pass]
+- Posts made before categories existed show as "uncategorized" and appear under All -[Pass]
+- The server rejects categories that arent included in the enum list -[Pass]
+- Picking a category that has no posts shows "no posts" instead of a blank page -[Pass]
+- Changing a post's category when editing it saves and shows the new category -[Pass]
+
+Known issues: None
+
+## AI Usage
+Nothing additional
+
+
