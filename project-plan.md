@@ -58,6 +58,41 @@ I am unsure about the react libraries I have to install but I will read up on th
 
 Tools: Claude
 What I used them for: Needed help figuring out what to do with activities 8 and 9 because I thought I had already done them but I didn't, so I needed to do them and I did them in reverse order so merging everything was an absolute mess. Also used claude to write my css rules for the buttons because I'm pretty good at css and I just wanted to worry about other things.
-How I checked the result: Trial and error, reading the error messages in the dev tools. I still had to fix some of the css rules, they weren't perfect. 
+How I checked the result: Trial and error, reading the error messages in the dev tools. I still had to fix some of the css rules, they weren't perfect. I don't have claude installed on my computer or anything so the most I could do was send it screenshots of the errors and it walked me through what to check and what to fix.
 
+## Milestone 2: Progress
+
+Task status:
+
+1. Create the final-project branch and project-plan.md - done
+2. Install react-markdown and remark-gfm - done
+3. Render the post body as Markdown in PostDetail.jsx - done
+4. Add the Markdown preview to PostForm.jsx - done
+5. Show a plain-text preview in PostCard.jsx - done
+6. Add the category field to the Post schema and routes - done
+7. Add the category select to PostForm.jsx - done
+8. Show the category in PostCard.jsx and PostDetail.jsx - done
+9. Add the category filter to Home.jsx and update getPosts in api.js - done
+10. Test everything, update the README, record the video - not started
+
+What works now:
+- Markdown on the post page: I dont remember which commit had this 
+- Markdown preview in the form: "Added markdown preview"
+- Plain-text card previews: "Added plain text preview on home page"
+- Category field, validation, and filter on the server: Not sure
+- Category dropdown and sending it to the server: "Add dropdown to select category"
+- Category filter buttons on Home: "Finished category filter buttons"
+
+Changes to the plan:
+- Added the remove-markdown package for the card previews
+- My new categories are Technology, Lifestyle, Entertainment, Travel, Food, Sports, and Other. Older posts show as Uncategorized
+- Activities 8 and 9 had to be brought into my branch first
+
+Problems:
+- Activities 8 & 9 were missing from my branch, so the merge had a lot of conflicts. I had to go through each one and compare the old file to the new file and select which lines I needed to keep and which ones could be overwritten
+- The merge duplicated the Home component which hid every post. I removed the duplicate.
+- Older posts had no category, so editing them failed validation. I changed the form so it starts on Technology for those posts.
+- The merge also messed up some imports so I had to go through every file and make sure there were no missing or duplicate imports
+
+Remaining work: Run every check and record results, write the README section, record the video, and merge final-project into main
 
