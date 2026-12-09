@@ -32,6 +32,8 @@ app.get('/', (req, res) =>
  * @route POST api/users
  * @desc Register user
  */
+
+
 app.post('/api/users', [
   check('name', 'Name is required').not().isEmpty(),
   check('email', 'Please include a valid email').isEmail(),
@@ -135,7 +137,7 @@ app.post('/api/auth', [
           id: user.id,
           name: user.name
         }
-      };
+    };
 
       // Generate JWT token
       jwt.sign(
@@ -164,11 +166,16 @@ app.post('/api/auth', [
  */
 app.get('/api/posts', async (req, res) => {
   try {
-    const posts = await Post.find()
+    const filter = {};
+    if (req.query.category && req.query.category !== 'All') { //added filter for category query parameter
+      filter.category = req.query.category;
+    }
+
+    const posts = await Post.find(filter) // Apply the filter
       .populate('user', 'name')
       .sort({ createDate: -1 });
 
-    res.json(posts);
+    res.json(posts); // Return the posts as JSON
   } catch (error) {
     console.error(error.message);
     res.status(500).send('Server error');
@@ -207,6 +214,7 @@ app.post(
     auth,
     check('title', 'Title is required').not().isEmpty(),
     check('body', 'Body is required').not().isEmpty(),
+    check('category', 'Please choose a valid category').isIn(['Technology', 'Lifestyle', 'Entertainment', 'Travel', 'Food', 'Sports', 'Other']),
   ],
   async (req, res) => {
     const errors = validationResult(req);
@@ -215,12 +223,13 @@ app.post(
     }
 
     try {
-      const { title, body } = req.body;
+      const { title, body, category } = req.body;
 
       const newPost = new Post({
         user: req.user.id,
         title,
         body,
+        category,
       });
 
       const post = await newPost.save();
@@ -246,6 +255,7 @@ app.put(
     auth,
     check('title', 'Title is required').not().isEmpty(),
     check('body', 'Body is required').not().isEmpty(),
+    check('category', 'Please choose a valid category').isIn(['Technology', 'Lifestyle', 'Entertainment', 'Travel', 'Food', 'Sports', 'Other']),
   ],
   async (req, res) => {
     const errors = validationResult(req);
@@ -254,7 +264,7 @@ app.put(
     }
 
     try {
-      const { title, body } = req.body;
+      const { title, body, category } = req.body;
 
       const post = await Post.findById(req.params.id);
 
@@ -269,6 +279,7 @@ app.put(
 
       post.title = title;
       post.body = body;
+      post.category = category;
 
       await post.save();
       await post.populate('user', 'name');

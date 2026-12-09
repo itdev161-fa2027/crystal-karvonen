@@ -115,4 +115,8 @@ const Register = ({ onRegister, error: authError }) => {
   );
 };
 
+
 export default Register;
+
+
+
