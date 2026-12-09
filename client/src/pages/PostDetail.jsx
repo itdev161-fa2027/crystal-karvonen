@@ -99,6 +99,9 @@ const PostDetail = () => {
           <span className="post-detail-date">
             {formatDate(post.createDate)}
           </span>
+          <span 
+            className="post-category">{post.category}
+          </span>
         </div>
         <div className="post-detail-body">
           <Markdown remarkPlugins={[remarkGfm]}>

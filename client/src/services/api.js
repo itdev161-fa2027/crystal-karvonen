@@ -56,9 +56,11 @@ export const loginUser = async (email, password) => {
 };
 
 // Get all posts
-export const getPosts = async () => {
+export const getPosts = async (category) => {
   try {
-    const response = await api.get('/posts');
+    const response = await api.get('/posts', {
+      params: { category } //only attach the category parameter if it's not 'All'
+    });
     return response.data;
   } catch (error) {
     console.error('Error fetching posts:', error);

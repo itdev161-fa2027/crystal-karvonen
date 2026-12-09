@@ -4,68 +4,99 @@
     padding: 2rem;
   }
 
-.home-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 2rem;
-}
-
-.home-header h1 {
-  color: #282c34;
-  margin: 0;
-}
-
-.create-post-button {
-  padding: 0.75rem 1.5rem;
-  background-color: #61dafb;
-  color: #282c34;
-  border-radius: 4px;
-  font-size: 1rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background-color 0.3s;
-}
-
-.create-post-button:hover {
-  background-color: #21a1c4;
-}
-
-.auth-message {
-  color: #666;
-  font-size: 1rem;
-  margin: 0;
-}
-
-.auth-message a {
-  color: #61dafb;
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.auth-message a:hover {
-  text-decoration: underline;
-}
-  .home-header h1 {
-   color: #282c34;
-   margin: 0 0 0.5rem;
+  .home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
   }
 
- .auth-message {
-   color: #666;
-   font-size: 1rem;
-   margin: 0;
- }
+  .home-header h1 {
+    color: #282c34;
+    margin: 0;
+  }
 
- .auth-message a {
-   color: #61dafb;
-   text-decoration: none;
-   font-weight: 600;
- }
+  .create-post-button {
+    padding: 0.75rem 1.5rem;
+    background-color: #61dafb;
+    color: #282c34;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
 
- .auth-message a:hover {
-   text-decoration: underline;
- }
+  .create-post-button:hover {
+    background-color: #21a1c4;
+  }
+
+  .auth-message {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+  }
+
+  .auth-message a {
+    color: #61dafb;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .auth-message a:hover {
+    text-decoration: underline;
+  }
+
+  .home-header h1 {
+    color: #282c34;
+    margin: 0 0 0.5rem;
+  }
+
+  .auth-message {
+    color: #666;
+    font-size: 1rem;
+    margin: 0;
+  }
+
+  .auth-message a {
+    color: #61dafb;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .auth-message a:hover {
+    text-decoration: underline;
+  }
+
+  .category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .filter-button {
+    padding: 0.5rem 1rem;
+    border: 2px solid #e0e0e0;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #282c34;
+  }
+
+  .filter-button.active {
+    background-color: #61dafb;
+    border-color: #61dafb;
+    font-weight: 600;
+  }
+
+  .filter-button:focus {
+    outline: none;
+  }
+
+  .filter-button:hover {
+    border-color: #61dafb;
+  }
 
   .loading,
   .error {

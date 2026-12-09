@@ -20,7 +20,6 @@ What I will test:
 - The preview updates as the user types
 
 
-
 ### Enhancement: Post categories
 
 What the user will see: The user will be able to select a tag from a dropdown box that gives a rough idea of what their post is about. Then on the home page, they will be able to choose a category while viewing posts and filter all of the posts to only show posts with the selected category. Or they can choose to see all of the posts.
@@ -44,21 +43,21 @@ Categories: Technology, lifestyle, tutorial, other. Older posts without a catego
 1. Create the final-project branch and project-plan.md - [2] Done
 2. Install react-markdown and remark-gfm - [2] Done
 3. Render the post body as Markdown in PostDetail.jsx - [2] Done
-4. Add the Markdown preview to PostForm.jsx - [2]
-5. Show a plain-text preview in PostCard.jsx - [2]
-6. Add the category field to the Post schema and routes - [3]
-7. Add the category select to PostForm.jsx - [3]
-8. Show the category in PostCard.jsx and PostDetail.jsx - [3]
-9. Add the category filter to Home.jsx and update getPosts in api.js - [3]
+4. Add the Markdown preview to PostForm.jsx - [2] 
+5. Show a plain-text preview in PostCard.jsx - [2] 
+6. Add the category field to the Post schema and routes - [3] 
+7. Add the category select to PostForm.jsx - [3] 
+8. Show the category in PostCard.jsx and PostDetail.jsx - [3] 
+9. Add the category filter to Home.jsx and update getPosts in api.js - [3] 
 10. Test everything, update the README, record the video - [4]
 
 ### Questions or Risks
 I am unsure about the react libraries I have to install but I will read up on them.
 
-
 ## AI Usage
 
-Tools: 
-What I used them for: 
-How I checked the result: 
+Tools: Claude
+What I used them for: Needed help figuring out what to do with activities 8 and 9 because I thought I had already done them but I didn't, so I needed to do them and I did them in reverse order so merging everything was an absolute mess. Also used claude to write my css rules for the buttons because I'm pretty good at css and I just wanted to worry about other things.
+How I checked the result: Trial and error, reading the error messages in the dev tools. I still had to fix some of the css rules, they weren't perfect. 
+
 
